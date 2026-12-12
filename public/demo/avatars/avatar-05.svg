@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Avatar de demostración 05">
+  <rect width="200" height="200" fill="#4a1d26"/>
+  <circle cx="100" cy="82" r="38" fill="#c9a227"/>
+  <path d="M30 200c0-50 31-84 70-84s70 34 70 84z" fill="#c9a227" opacity=".92"/>
+  <text x="100" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#4a1d26">DEMO 05</text>
+</svg>
